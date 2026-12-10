@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Keyboard Shortcuts</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="page-header">
+    <h1>Keyboard Shortcuts</h1>
+    <p>A quick reference for shortcuts used in common software.</p>
+  </header>
+
+  <main class="container">
+    <section class="controls" aria-label="Shortcut controls">
+      <input id="searchInput" type="search" placeholder="Search software or action..." aria-label="Search shortcuts">
+      <select id="sortSelect" aria-label="Sort shortcuts">
+        <option value="">Sort by...</option>
+        <option value="software">Software (A-Z)</option>
+        <option value="action">Action (A-Z)</option>
+      </select>
+    </section>
+
+    <section class="software-filter">
+      <h2>Filter by software</h2>
+      <div id="softwareButtons" class="button-list">
+        <button class="filter-button active" data-software="all">All</button>
+      </div>
+    </section>
+
+    <p id="message" class="message" aria-live="polite"></p>
+
+    <section class="table-section">
+      <table>
+        <caption>Common keyboard shortcuts — click a row for a tip; double-click to add it to your practice list.
+        </caption>
+        <thead>
+          <tr>
+            <th>Software</th>
+            <th>Action</th>
+            <th>Windows</th>
+            <th>Mac</th>
+          </tr>
+        </thead>
+        <tbody id="shortcutTable"></tbody>
+      </table>
+    </section>
+
+    <section class="practice-section">
+      <div class="practice-heading">
+        <h2>Practice list</h2>
+        <button id="clearPractice" class="clear-button" type="button">Clear list</button>
+      </div>
+      <p class="small-note">Double-click any shortcut row to add it here.</p>
+      <ul id="practiceList"></ul>
+    </section>
+  </main>
+
+  <footer>Keyboard Shortcuts Reference</footer>
+  <script src="script.js"></script>
+</body>
+
+</html>
