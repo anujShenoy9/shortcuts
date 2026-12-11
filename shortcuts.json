@@ -1,0 +1,100 @@
+[
+  {
+    "software": "Chrome",
+    "action": "Open new tab",
+    "windows": "Ctrl + T",
+    "mac": "Cmd + T",
+    "tip": "Hold Shift as well to reopen the tab you just closed."
+  },
+  {
+    "software": "Chrome",
+    "action": "Reopen closed tab",
+    "windows": "Ctrl + Shift + T",
+    "mac": "Cmd + Shift + T",
+    "tip": "Chrome remembers several closed tabs, so press it repeatedly."
+  },
+  {
+    "software": "Chrome",
+    "action": "Find on page",
+    "windows": "Ctrl + F",
+    "mac": "Cmd + F",
+    "tip": "Press Enter to jump to the next match."
+  },
+  {
+    "software": "Excel",
+    "action": "Edit active cell",
+    "windows": "F2",
+    "mac": "Ctrl + U",
+    "tip": "Edits inside the cell instead of replacing its contents."
+  },
+  {
+    "software": "Excel",
+    "action": "Insert current date",
+    "windows": "Ctrl + ;",
+    "mac": "Ctrl + ;",
+    "tip": "Use Ctrl + Shift + ; for the current time."
+  },
+  {
+    "software": "Excel",
+    "action": "Fill down",
+    "windows": "Ctrl + D",
+    "mac": "Cmd + D",
+    "tip": "Select the source cell and the cells below it first."
+  },
+  {
+    "software": "PowerPoint",
+    "action": "Start slideshow",
+    "windows": "F5",
+    "mac": "Cmd + Shift + Return",
+    "tip": "Press Shift + F5 to start from the current slide."
+  },
+  {
+    "software": "PowerPoint",
+    "action": "Duplicate slide",
+    "windows": "Ctrl + Shift + D",
+    "mac": "Cmd + Shift + D",
+    "tip": "Select the slide in the left pane before using it."
+  },
+  {
+    "software": "VS Code",
+    "action": "Open command palette",
+    "windows": "Ctrl + Shift + P",
+    "mac": "Cmd + Shift + P",
+    "tip": "Every command in the editor can be run from here."
+  },
+  {
+    "software": "VS Code",
+    "action": "Toggle line comment",
+    "windows": "Ctrl + /",
+    "mac": "Cmd + /",
+    "tip": "Works on several selected lines at once."
+  },
+  {
+    "software": "VS Code",
+    "action": "Move line up or down",
+    "windows": "Alt + Up / Down",
+    "mac": "Option + Up / Down",
+    "tip": "No cutting and pasting needed to reorder code."
+  },
+  {
+    "software": "Word",
+    "action": "Bold selected text",
+    "windows": "Ctrl + B",
+    "mac": "Cmd + B",
+    "tip": "Press it again to switch bold off."
+  },
+  {
+    "software": "Word",
+    "action": "Save document",
+    "windows": "Ctrl + S",
+    "mac": "Cmd + S",
+    "tip": "Save early and often to avoid losing work."
+  },
+  {
+    "software": "Word",
+    "action": "Undo last action",
+    "windows": "Ctrl + Z",
+    "mac": "Cmd + Z",
+    "tip": "Redo with Ctrl + Y (Windows) or Cmd + Shift + Z (Mac)."
+  }
+]
